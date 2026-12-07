@@ -204,6 +204,8 @@ footer {
 footer a { color: var(--text-primary); text-decoration: none; font-size: 0.95rem; }
 footer a:hover { color: var(--accent); }
 .footer-links { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+.footer-links a { display: inline-flex; align-items: center; gap: 0.45rem; }
+.footer-icon { width: 16px; height: 16px; flex-shrink: 0; }
 .github-link { display: inline-flex; align-items: center; gap: 0.45rem; }
 .github-link svg { width: 18px; height: 18px; fill: currentColor; }
 
@@ -357,14 +359,25 @@ footer a:hover { color: var(--accent); }
 <footer>
 <span>© {{app_title}}</span>
 <div class="footer-links">
-<a href="https://vakarian.website" target="_blank" rel="noopener noreferrer">vakarian.website</a>
+<a href="https://vakarian.website" target="_blank" rel="noopener noreferrer">
+<svg class="footer-icon" aria-hidden="true" viewBox="0 0 512 512" fill="currentColor">
+<path d="M409.4 313.4 L438.9 330.2 A217 217 0 1 0 309.7 449.5 L303.2 415.8 A183 183 0 1 1 409.4 313.4 Z M314.7 259.6 L347.6 278.3 A109 217 0 1 0 304 419.7 L294.4 370.1 A75 183 0 1 1 314.7 259.6 Z M60 141 L60 175 Q240 219 420 175 L420 141 Q240 185 60 141 Z M60 313 L60 347 Q177 375.6 294 367 L287.3 333.5 Q173.5 340.7 60 313 Z M296 272 L334 468 L368 428 L420 492 L468 452 L416 390 L472 372 Z"/>
+</svg>
+vakarian.website
+</a>
 <a class="github-link" href="https://github.com/vakarianplay/telegram_bots/tree/main/PyTelegramRichPost" target="_blank" rel="noopener noreferrer">
 <svg viewBox="0 0 24 24" aria-hidden="true">
 <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.94.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.36-1.3-1.73-1.3-1.73-1.06-.73.08-.72.08-.72 1.17.08 1.78 1.21 1.78 1.21 1.04 1.78 2.73 1.27 3.4.97.11-.76.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.71 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.45.11-3.03 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.83 0c2.21-1.49 3.19-1.18 3.19-1.18.64 1.58.24 2.74.12 3.03.75.81 1.2 1.84 1.2 3.1 0 4.44-2.69 5.41-5.25 5.7.42.36.8 1.06.8 2.14 0 1.55-.01 2.8-.01 3.18 0 .32.21.69.8.57A10.51 10.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
 </svg>
 GitHub
 </a>
-<a href="https://github.com/vakarianplay/telegram_bots/tree/main/PyTelegramRichPost/deploy.md" target="_blank" rel="noopener noreferrer">Инструкция по развёртыванию</a>
+<a href="https://github.com/vakarianplay/telegram_bots/tree/main/PyTelegramRichPost/deploy.md" target="_blank" rel="noopener noreferrer">
+<svg class="footer-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 3.75h8l4 4v12.5a.75.75 0 0 1-.75.75h-10.5a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.75Z"/>
+<path d="M14 4v4h4M9 13h6M9 16.5h6"/>
+</svg>
+Инструкция по развёртыванию
+</a>
 </div>
 </footer>
 </div>
